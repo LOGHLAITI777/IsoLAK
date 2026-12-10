@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ماستيك للعزل المائي 💧 | توصيل 58 ولاية</title>
 <meta name="description" content="ماستيك عازل للقطرة – قل وداعاً للتسربات المائية. جودة عالية وأسعار تنافسية، توصيل لجميع الولايات.">
-<link rel="canonical" href="https://buyitdz.a.ayor.ai/buyitdz/mastic-isolec">
+<link rel="canonical" href="https://isolec.vercel.app/">
 
 <meta property="og:title" content="ماستيك للعزل المائي 💧">
 <meta property="og:description" content="قل وداعاً للتسربات المائية 💧">
 <meta property="og:image" content="https://buyitdz.a.ayor.ai/buyitdz/MEDIA/image_06b46256-7ca4-4d77-93a6-3c4d02c76bed.webp">
 <meta property="og:type" content="product">
-<meta property="og:url" content="https://buyitdz.a.ayor.ai/buyitdz/mastic-isolec">
+<meta property="og:url" content="https://isolec.vercel.app/">
 <meta property="product:price:amount" content="1200">
 <meta property="product:price:currency" content="DZD">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,7 +31,7 @@
     "price": "1200",
     "priceCurrency": "DZD",
     "availability": "https://schema.org/InStock",
-    "url": "https://buyitdz.a.ayor.ai/buyitdz/mastic-isolec"
+    "url": "https://isolec.vercel.app/"
   }
 }
 </script>
@@ -175,26 +175,18 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 .message-error { background: #ffeaea; color: #b71c1c; border: 1px solid #f5b7b7; display: block; }
 .message-warning { background: #fff3cd; color: #856404; border: 1px solid #ffeeba; display: block; }
 
-/* ===== معرض صور وصف المنتج (تحت زر تأكيد الطلب) ===== */
+/* ===== معرض صورة وصف المنتج ===== */
 .desc-gallery {
   margin-top: 25px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);   /* 3 أعمدة صغيرة على الهاتف */
-  gap: 8px;
+  text-align: center;
 }
 .desc-gallery img {
-  width: 100%;
+  max-width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
   display: block;
-  border-radius: 8px;
+  border-radius: 12px;
+  margin: 0 auto;
   background: #f0f0f0;
-}
-
-/* على الشاشات الأكبر: 4 أعمدة */
-@media (min-width: 600px) {
-  .desc-gallery { grid-template-columns: repeat(4, 1fr); gap: 10px; }
 }
 
 /* ===== Footer ===== */
@@ -389,11 +381,9 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
       <div id="messageBox" class="message-box" role="alert" aria-live="polite"></div>
     </form>
 
-    <!-- ===== 7 صور لوصف المنتج تحت زر تأكيد الطلب =====
-         ✏️ استبدل قيمة src في كل صورة برابط صورتك الحقيقي -->
+    <!-- ===== صورة وصف المنتج تحت زر تأكيد الطلب ===== -->
     <div class="desc-gallery" id="descGallery">
-      <!-- صورة 1 (مثلاً الإنفوجرافيك الرئيسي) -->
-      <img src="1.jpg" alt="وصف المنتج 1" loading="lazy">
+      <img src="1.jpg" alt="إنفوجرافيك وصف ماستيك ISOLEC للعزل المائي" loading="lazy">
     </div>
   </div>
 
@@ -707,7 +697,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     var officeName = method === 'office' ? $('office').value : '';
     var address = method === 'home' ? $('address').value.trim() : '';
 
-    // حساب الإجمالي مباشرة (تم إزالة قسم الأسعار من الواجهة)
+    // حساب الإجمالي مباشرة
     var deliveryCost = getDeliveryCost(wilayaIndex, method);
     var total = (selectedVariant ? selectedVariant.price : 0) + deliveryCost;
 
@@ -813,7 +803,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     $('altPhone').addEventListener('blur', validateAltPhone);
     $('order-form').addEventListener('submit', submitOrder);
   }
-
+f
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initPage);
   } else {
