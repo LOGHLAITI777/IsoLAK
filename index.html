@@ -24,7 +24,7 @@
   "@type": "Product",
   "name": "ماستيك للعزل المائي",
   "description": "ماستيك عازل للقطرة، جودة عالية لتغطية التسربات المائية.",
-  "image": "https://buyitdz.a.ayor.ai/buyitdz/MEDIA/image_06b46256-7ca4-4d77-93a6-3c4d02c76bed.webp",
+  "image": "003.webp",
   "brand": { "@type": "Brand", "name": "ISOLEC" },
   "offers": {
     "@type": "Offer",
@@ -527,8 +527,8 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 (function () {
   'use strict';
 
-  // ⚠️ ضع رابط Google Apps Script الخاص بك هنا
-  var GOOGLE_SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+  // ✅ تم إدراج رابط الغوغل شيت الخاص بك هنا
+  var GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxjXMmaRJygZoc_o_c3gmf7NhmnoTlhxf_lpL0Xh6J17sYagw2CqkjPZ-RK1M5wuh4Q/exec';
   var PRODUCT_NAME = 'ماستيك للعزل المائي 💧';
   var PHONE_REGEX = /^0[0-9]{9}$/;
 
@@ -845,13 +845,14 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
       "Nom Complet": fullName,
       "Téléphone 1": formatPhone(phone),
       "Téléphone 2": altPhone ? formatPhone(altPhone) : '',
-      "Produit": PRODUCT_NAME + ' - ' + selectedVariant.label,
-      "Quantité": selectedVariant.qty,
-      "Adresse": method === 'home' ? address : '',
+      "Code Wilaya": wilayaIndex, // ✅ تم إضافة رمز الولاية هنا
       "Wilaya": wilayaFr,
       "Commune": '',
+      "Adresse": method === 'home' ? address : '',
+      "Produit": PRODUCT_NAME + ' - ' + selectedVariant.label,
+      "Quantité": selectedVariant.qty,
       "Prix total de la commande": total,
-      "Stopdesk": method === 'office' ? 'OUI' : 'NON',
+      "Stopdesk": method === 'office' ? 'OUI' : '',
       "Nom StopDesk": officeName,
       "Date": dateStr + ' ' + timeStr,
       "event_id": dedupKey
