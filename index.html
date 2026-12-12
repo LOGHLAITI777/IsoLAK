@@ -12,7 +12,7 @@
 <meta property="og:image" content="003.webp">
 <meta property="og:type" content="product">
 <meta property="og:url" content="https://isolec.vercel.app/">
-<meta property="product:price:amount" content="1200">
+<meta property="product:price:amount" content="1500">
 <meta property="product:price:currency" content="DZD">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ماستيك للعزل المائي 💧">
@@ -28,7 +28,7 @@
   "brand": { "@type": "Brand", "name": "ISOLEC" },
   "offers": {
     "@type": "Offer",
-    "price": "1200",
+    "price": "1500",
     "priceCurrency": "DZD",
     "availability": "https://schema.org/InStock",
     "url": "https://isolec.vercel.app/"
@@ -56,7 +56,7 @@ fbq('track', 'ViewContent', {
   content_ids: ['396405a1-2f7d-4274-b49b-a880ff07539f'],
   content_name: 'ماستيك للعزل المائي 💧',
   content_type: 'product',
-  value: 1200,
+  value: 1500,
   currency: 'DZD'
 });
 </script>
@@ -65,17 +65,17 @@ src="https://www.facebook.com/tr?id=1687658426355689&ev=PageView&noscript=1"
 alt=""/></noscript>
 
 <link rel="icon" href="000.png" type="image/png">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Cairo', sans-serif; background: #fafafa; color: #000; }
 .container { max-width: 800px; margin: auto; padding: 15px; }
 
-/* ===== Header ===== */
-.black-header { background: #000; padding: 12px 0; text-align: center; }
+/* ===== Header (أعلى الصفحة باللون الأزرق) ===== */
+.black-header { background: #235CEC; padding: 12px 0; text-align: center; }
 .logo-box img { height: 48px; display: block; margin: 0 auto; object-fit: contain; }
 
-.announcement-bar { background: #235CEC; color: #fff; text-align: center; padding: 8px 12px; font-size: 13px; font-weight: 600; }
+.announcement-bar { background: #235CEC; color: #fff; text-align: center; padding: 8px 12px; font-size: 13px; font-weight: 600; border-top: 1px solid rgba(255,255,255,0.2); }
 .announcement-bar a { color: #fff; text-decoration: underline; }
 
 /* ===== Slider ===== */
@@ -167,13 +167,24 @@ body { font-family: 'Cairo', sans-serif; background: #fafafa; color: #000; }
 .section-label { text-align: center; font-weight: 600; margin: 15px 0 8px; color: #000; font-size: 16px; }
 
 .variants-section {
-  background: #fdfaf5;
+  background: #235CEC;
   border-radius: 20px;
-  padding: 18px 14px;
+  padding: 22px 16px;
   margin: 15px 0;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 4px 15px rgba(35,92,236,0.3);
+  border: 1px solid #1a4bc4;
 }
-.variants-wrapper { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+
+.variants-section .section-label {
+  font-size: 24px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 15px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.variants-wrapper { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+
 .variant-btn {
   display: flex;
   align-items: center;
@@ -181,20 +192,20 @@ body { font-family: 'Cairo', sans-serif; background: #fafafa; color: #000; }
   gap: 12px;
   width: 100%;
   padding: 14px 18px;
-  border: 2px solid #e5e0d5;
+  border: 2px solid transparent;
   border-radius: 14px;
-  background: #fff;
+  background: #E7EBFF;
   cursor: pointer;
   font-family: 'Cairo', sans-serif;
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
   color: #000;
   text-align: right;
   transition: all 0.25s ease;
   position: relative;
 }
-.variant-btn:hover { transform: translateY(-1px); border-color: #235CEC; }
-.variant-btn.active { border-color: #235CEC; background: #E7EBFF; box-shadow: 0 4px 12px rgba(35,92,236,0.15); }
+.variant-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
+.variant-btn.active { border-color: #fff; background: #fff; box-shadow: 0 0 15px rgba(255,255,255,0.6); }
 .variant-btn .v-label { flex: 1; }
 .variant-btn .v-price { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
 .variant-btn .v-price .current { color: #235CEC; font-size: 17px; font-weight: 800; }
@@ -203,7 +214,7 @@ body { font-family: 'Cairo', sans-serif; background: #fafafa; color: #000; }
 
 /* ===== Description ===== */
 .product-description { margin: 20px 0; }
-.desc-title { background: #000; color: ##235CEC; padding: 10px 15px; border-radius: 10px 10px 0 0; font-weight: 700; }
+.desc-title { background: #000; color: #fff; padding: 10px 15px; border-radius: 10px 10px 0 0; font-weight: 700; }
 .desc-body { border: 2px solid #000; border-top: none; padding: 15px; border-radius: 0 0 10px 10px; line-height: 1.8; background: #fff; font-size: 15px; }
 .desc-body img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
 
@@ -318,7 +329,7 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
   <!-- Price -->
   <div class="price-wrapper">
     <div class="price-display">
-      <span class="amount">1200</span>
+      <span class="amount">1500</span>
       <span class="currency">دج / كغ</span>
     </div>
   </div>
@@ -386,45 +397,45 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     <div class="variants-wrapper" id="variantsWrapper">
       <button class="variant-btn" type="button"
               data-id="eaa8faf9-d7da-4f9a-b694-9ae2e2b9045e"
-              data-price="1200" data-qty="1"
+              data-price="1500" data-qty="1"
               data-label="01 كغ ماستيك عازل للقطرة">
         <span class="v-label">أطلب 01 كغ من ماستيك عازل للقطرة</span>
-        <span class="v-price"><span class="current">1200 دج</span></span>
+        <span class="v-price"><span class="current">1500 دج</span></span>
       </button>
 
       <button class="variant-btn" type="button"
               data-id="a6841891-cac8-4ccd-a792-ac9d17177580"
-              data-price="2400" data-qty="3"
+              data-price="3000" data-qty="3"
               data-label="02 كغ + 01 كغ مجاناً (3 كغ)">
         <span class="badge">الأكثر طلباً 📣</span>
         <span class="v-label">🎁 أطلب 2 كغ وتحصل على 01 كغ مجاناً</span>
         <span class="v-price">
-          <span class="current">2400 دج</span>
-          <span class="crossed">3600 دج</span>
+          <span class="current">3000 دج</span>
+          <span class="crossed">4500 دج</span>
         </span>
       </button>
 
       <button class="variant-btn" type="button"
               data-id="d9749184-714e-4503-a93f-abd34d1627f5"
-              data-price="3600" data-qty="5"
+              data-price="4500" data-qty="5"
               data-label="03 كغ + 02 كغ مجاناً (5 كغ)">
         <span class="badge">أفضل عرض 📣</span>
         <span class="v-label">🎁 أطلب 3 كغ وتحصل على 02 كغ مجاناً</span>
         <span class="v-price">
-          <span class="current">3600 دج</span>
-          <span class="crossed">6000 دج</span>
+          <span class="current">4500 دج</span>
+          <span class="crossed">7500 دج</span>
         </span>
       </button>
 
       <button class="variant-btn" type="button"
               data-id="b46b2ce1-ded9-4a44-84e6-03251fdb9ead"
-              data-price="4800" data-qty="7"
+              data-price="6000" data-qty="7"
               data-label="04 كغ + 03 كغ مجاناً (7 كغ)">
         <span class="badge">كامل القطرة 📣</span>
         <span class="v-label">🎁 أطلب 4 كغ وتحصل على 03 كغ مجاناً</span>
         <span class="v-price">
-          <span class="current">4800 دج</span>
-          <span class="crossed">8400 دج</span>
+          <span class="current">6000 دج</span>
+          <span class="crossed">10500 دج</span>
         </span>
       </button>
     </div>
@@ -486,9 +497,18 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
         <select id="office"></select>
       </div>
 
+      <!-- ✅ حقل البلدية (قائمة منسدلة) -->
+      <div class="form-group hidden" id="commune-group">
+        <label for="commune"><span class="required">*</span>البلدية</label>
+        <select id="commune">
+          <option value="">اختر البلدية</option>
+        </select>
+      </div>
+
+      <!-- ✅ حقل العنوان الكامل (اختياري) -->
       <div class="form-group hidden" id="address-group">
-        <label for="address"><span class="required">*</span>العنوان الكامل</label>
-        <input type="text" id="address" placeholder="البلدية، الحي، الشارع...">
+        <label for="address">العنوان الكامل (اختياري)</label>
+        <input type="text" id="address" placeholder="الحي، الشارع...">
       </div>
 
       <button type="submit" class="submit-btn" id="submit-button">تأكيد الطلب</button>
@@ -527,7 +547,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
 (function () {
   'use strict';
 
-  // ✅ تم إدراج رابط الغوغل شيت الخاص بك هنا
   var GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxjXMmaRJygZoc_o_c3gmf7NhmnoTlhxf_lpL0Xh6J17sYagw2CqkjPZ-RK1M5wuh4Q/exec';
   var PRODUCT_NAME = 'ماستيك للعزل المائي 💧';
   var PHONE_REGEX = /^0[0-9]{9}$/;
@@ -574,70 +593,95 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
   var wilayaNames = ["","أدرار","الشلف","الأغواط","أم البواقي","باتنة","بجاية","بسكرة","بشار","البليدة","البويرة","تمنراست","تبسة","تلمسان","تيارت","تيزي وزو","الجزائر","الجلفة","جيجل","سطيف","سعيدة","سكيكدة","سيدي بلعباس","عنابة","قالمة","قسنطينة","المدية","مستغانم","المسيلة","معسكر","ورقلة","وهران","البيض","إيليزي","برج بوعريريج","بومرداس","الطارف","تندوف","تيسمسيلت","الوادي","خنشلة","سوق أهراس","تيبازة","ميلة","عين الدفلى","النعامة","عين تموشنت","غرداية","غليزان","تيميمون","برج باجي مختار","أولاد جلال","بني عباس","عين صالح","عين قزام","تقرت","جانت","المغير","المنيعة"];
   var wilayaNamesFr = ["","Adrar","Chlef","Laghouat","Oum El Bouaghi","Batna","Béjaïa","Biskra","Béchar","Blida","Bouira","Tamanrasset","Tébessa","Tlemcen","Tiaret","Tizi Ouzou","Alger","Djelfa","Jijel","Sétif","Saïda","Skikda","Sidi Bel Abbès","Annaba","Guelma","Constantine","Médéa","Mostaganem","M'Sila","Mascara","Ouargla","Oran","El Bayadh","Illizi","Bordj Bou Arréridj","Boumerdès","El Tarf","Tindouf","Tissemsilt","El Oued","Khenchela","Souk Ahras","Tipaza","Mila","Aïn Defla","Naâma","Aïn Témouchent","Ghardaïa","Relizane","Timimoun","Bordj Badji Mokhtar","Ouled Djellal","Béni Abbès","In Salah","Aïn Guezzam","Touggourt","Djanet","El M'Ghair","El Meniaa"];
 
+  // ✅ قائمة البلديات (شاملة لأغلب الولايات)
+  var communesByWilaya = {
+    1: ["أدرار", "تامست", "شروين", "رقان", "زاوية كنتة", "أولاد أحمد تيمي", "أولاد السعيد", "تسابيت", "تيميمون", "أولاد السعيد", "قصر قدور", "شروين", "أولاد عيسى", "طالمين", "تينركوك", "أقبلي", "تيمقتن", "إن زغمير", "سالي", "فنوغيل", "بودة", "المطارفة", "دلدول", "تيت", "تامنطيط", "أولاد سعيد", "قصر قدور", "تسابيت", "تيميمون", "شروين", "رقان", "أولاد أحمد تيمي", "إن زغمير", "تيت", "تامست", "زاوية كنتة", "أولاد السعيد", "تيمقتن", "تاوريرت", "أولاد عيسى", "أقبلي", "تيميمون", "شروين", "رقان", "المطارفة", "بودة", "دلدول", "أولاد سعيد", "قصر قدور", "تسابيت", "تيميمون", "أولاد أحمد تيمي", "إن زغمير", "تيت", "تامست", "زاوية كنتة", "أولاد السعيد", "تيمقتن", "تاوريرت", "أولاد عيسى", "أقبلي"],
+    2: ["الشلف", "تنس", "بوقادير", "وادي الفضة", "الأبيض مجاجة", "أولاد فارس", "عين مران", "بني حواء", "الظهرة", "الزبوجة", "أبو الحسن", "بني بوعتاب", "أولاد عباس", "الشطية", "المشرية", "تاوقريت", "الهرانفة", "وادي سلي", "سنجاس", "أولاد بن عبد القادر", "الصبحة", "بني راشد", "المرسى", "سيدي عبد الرحمن", "الظهرة", "أولاد فارس", "وادي الفضة", "بوقادير", "تنس", "الشلف"],
+    3: ["الأغواط", "قصر الحيران", "عين ماضي", "الحويطة", "حاسي الرمل", "أفلو", "بريدة", "الغيشة", "تاجموت", "حاسي الدلاعة", "الحاجرة", "سيدي مخلوف", "تاويالة", "قلتة سيدي سعد", "عين سيدي علي", "تاجرونة", "الخنق", "بوزكار", "وادي مرة", "بيوضة", "تاجموت"],
+    4: ["أم البواقي", "عين البيضاء", "عين مليلة", "عين فكرون", "مسكيانة", "سيقوس", "عين الكرش", "الرحية", "قصر الصباحي", "عين بابوش", "بحير الشرقي", "الحرملية", "خنشلة", "سوق نعمان", "بئر الشهداء", "عين الزيتون", "الزرق", "الفجوج", "بئر الشهداء", "عين البيضاء", "عين مليلة", "أم البواقي"],
+    5: ["باتنة", "بريكة", "عين التوتة", "مروانة", "بوزينة", "أريس", "تازولت", "نقاوس", "سريانة", "الرحبات", "تيمقاد", "سفيان", "بومقر", "عين ياقوت", "الشمرة", "لازرو", "رأس العيون", "سقانة", "عين جاسر", "تيلاطو", "بريكة", "باتنة"],
+    6: ["بجاية", "أقبو", "سيدي عيش", "أميزور", "خراطة", "صدوق", "أوقاس", "سوق الاثنين", "تازمالت", "أدكار", "سيدي عيش", "تيفرة", "أمالو", "بني كسيلة", "القصر", "أوقاس", "بجاية"],
+    7: ["بسكرة", "أولاد جلال", "طولقة", "سيدي عقبة", "زريبة الوادي", "أوماش", "فوغالة", "شتمة", "ليشانة", "مشونش", "بسكرة"],
+    8: ["بشار", "القنادسة", "العبادلة", "بني ونيف", "تاغيت", "لحمر", "موغل", "بشار"],
+    9: ["البليدة", "بوفاريك", "الأربعاء", "موزاية", "أولاد يعيش", "بوقرة", "سوما", "بني مراد", "الشبلي", "أولاد سلامة", "بليدة"],
+    10: ["البويرة", "سور الغزلان", "عين بسام", "الأخضرية", "مشدالة", "بشلول", "حيزر", "البويرة"],
+    11: ["تمنراست", "عين قزام", "إن صالح", "تاظروك", "أبلسة", "إدلس", "تمنراست"],
+    12: ["تبسة", "بئر العاتر", "الشريعة", "الونزة", "مرسط", "نقرين", "العوينات", "تبسة"],
+    13: ["تلمسان", "مغنية", "الرمشي", "ندرومة", "بني بوسعيد", "منصورة", "شتوان", "تلمسان"],
+    14: ["تيارت", "السوقر", "فرندة", "قصر الشلالة", "مهدية", "عين الذهب", "تيارت"],
+    15: ["تيزي وزو", "ذراع بن خدة", "عزازقة", "تيقزيرت", "بوغني", "ماكودة", "تيزي وزو"],
+    16: ["الجزائر الوسطى", "باب الوادي", "حسين داي", "بئر مراد رايس", "الحراش", "براقي", "بئر توتة", "باب الزوار", "الدرارية", "الشراقة", "دالي إبراهيم", "عين البنيان", "بوزريعة", "بئرخادم", "المدنية", "القبة", "الرويبة", "الرغاية", "برج الكيفان", "الدار البيضاء", "باب حسن", "المرادية", "سيدي امحمد", "المحمدية", "وادي السمار", "العاشور", "باش جراح", "الخروبة", "جسر قسنطينة", "السحاولة", "اولاد شبل", "تسالة المرجة", "عين طاية", "برج البحري", "العقبة", "بومرداس", "بابا حسن", "بن عكنون", "الرحمانية", "رأس الماء", "حيدرة", "بئر خادم", "سيدي موسى", "عين بنيان", "سيدي عبد الله"],
+    17: ["الجلفة", "عين وسارة", "مسعد", "حاسي بحبح", "الإدريسية", "دار الشيوخ", "الجلفة"],
+    18: ["جيجل", "الطاهير", "الميلية", "العنصر", "الشقفة", "زيامة منصورية", "جيجل"],
+    19: ["سطيف", "العلمة", "عين ولمان", "بوقاعة", "عين الكبيرة", "بابور", "سطيف"],
+    20: ["سعيدة", "عين الحجر", "يوب", "الحساسنة", "أولاد براهيم", "سعيدة"],
+    21: ["سكيكدة", "عزابة", "القل", "الحروش", "تمالوس", "سكيكدة"],
+    22: ["سيدي بلعباس", "تلاغ", "سفيزف", "بن باديس", "مرحوم", "سيدي بلعباس"],
+    23: ["عنابة", "الحجار", "برحال", "البوني", "سرايدي", "عنابة"],
+    24: ["قالمة", "وادي الزناتي", "بوشقوف", "حمام النبائل", "هيليوبوليس", "قالمة"],
+    25: ["قسنطينة", "الخروب", "حامة بوزيان", "ديدوش مراد", "زيغود يوسف", "عين سمارة", "ابن باديس", "ابن زياد", "بوجريو", "مسعود بوجريو", "بني حميدان", "قسنطينة"],
+    26: ["المدية", "البرواقية", "قصر البخاري", "تابلاط", "عين بوسيف", "المدية"],
+    27: ["مستغانم", "عين تادلس", "ماسرة", "سيدي علي", "حاسي مماش", "مستغانم"],
+    28: ["المسيلة", "بوسعادة", "سيدي عيسى", "عين الملح", "مقرة", "المسيلة"],
+    29: ["معسكر", "سيق", "محمدية", "غريس", "تيغنيف", "معسكر"],
+    30: ["ورقلة", "حاسي مسعود", "تقرت", "الرويسات", "انقوسة", "ورقلة"],
+    31: ["وهران", "بئر الجير", "السانيا", "عين الترك", "أرزيو", "بطيوة", "بوتليليس", "مسرغين", "بوسفر", "الكرمة", "حاسي بونيف", "حاسي مفسوخ", "قديل", "مرسى الحجاج", "وادي تليلات", "عين الكرمة", "العنصر", "سيدي الشحمي", "بوفاطيس", "البرية", "تانقمارت", "الدرارية", "المستقبل", "حاسي عامر", "المرجة الكبرى", "المرجة الصغرى", "سيدي بن يبقى", "وهران"],
+    32: ["البيض", "بوقطب", "روقاصة", "الأبيض سيدي الشيخ", "البيض"],
+    33: ["إيليزي", "إن أمناس", "برج عمر إدريس", "إيليزي"],
+    34: ["برج بوعريريج", "رأس الوادي", "المنصورة", "الحمادية", "برج بوعريريج"],
+    35: ["بومرداس", "برج منايل", "الثنية", "دلس", "خميس الخشنة", "بومرداس"],
+    36: ["الطارف", "القالة", "بوثلجة", "الذرعان", "الطارف"],
+    37: ["تندوف", "أم العسل", "تندوف"],
+    38: ["تيسمسيلت", "ثنية الأحد", "خميستي", "تيسمسيلت"],
+    39: ["الوادي", "الرباح", "الرقيبة", "الدبيلة", "الوادي"],
+    40: ["خنشلة", "ششار", "قايس", "خنشلة"],
+    41: ["سوق أهراس", "سدراتة", "مداوروش", "سوق أهراس"],
+    42: ["تيبازة", "القليعة", "حجوط", "الشرشال", "تيبازة"],
+    43: ["ميلة", "فرجيوة", "شلغوم العيد", "ميلة"],
+    44: ["عين الدفلى", "خميس مليانة", "مليانة", "عين الدفلى"],
+    45: ["النعامة", "مشرية", "عين الصفراء", "النعامة"],
+    46: ["عين تموشنت", "حمام بوحجر", "بني صاف", "عين تموشنت"],
+    47: ["غرداية", "متليلي", "بريان", "غرداية"],
+    48: ["غليزان", "وادي رهيو", "مازونة", "غليزان"],
+    49: ["تيميمون", "شروين", "أولاد السعيد", "تيميمون"],
+    50: ["برج باجي مختار", "برج باجي مختار"],
+    51: ["أولاد جلال", "سيدي خالد", "أولاد جلال"],
+    52: ["بني عباس", "تامترت", "بني عباس"],
+    53: ["عين صالح", "فقارة الزوى", "عين صالح"],
+    54: ["عين قزام", "تين زواتين", "عين قزام"],
+    55: ["تقرت", "تماسين", "الزاوية العابدية", "تقرت"],
+    56: ["جانت", "برج الحواس", "جانت"],
+    57: ["المغير", "جامعة", "المغير"],
+    58: ["المنيعة", "حاسي الفحل", "المنيعة"]
+  };
+
   var officesByWilaya = {
-    1:["Hub Adrar 01 مكتب أدرار"],
-    2:["Hub Chlef 02 مكتب الشلف","Hub Ténès 02 مكتب تنس"],
-    3:["Hub Laghouat 03 مكتب الأغواط"],
-    4:["Hub Ain El Beida 04 مكتب عين البيضاء","Hub Oum El Bouaghi 04 مكتب أم البواقي"],
-    5:["Hub Batna 05 مكتب باتنة"],
-    6:["Hub Bejaia 06 مكتب بجاية","Hub Akbou 06 مكتب أقبو"],
-    7:["Hub Biskra 07 مكتب بسكرة"],
-    8:["Hub Béchar 08 مكتب بشار"],
-    9:["Hub Blida 09 مكتب البليدة","Hub Bougara 09 مكتب بوقرة","Hub Mouzaia 09 مكتب موزاية"],
-    10:["Hub Bouira 10 مكتب البويرة"],
-    11:["Hub Tamanrasset 11 مكتب تامنراست"],
-    12:["Hub Tebessa 12 مكتب تبسة"],
-    13:["Hub Tlemcen 13 مكتب تلمسان"],
-    14:["Hub Tiaret 14 مكتب تيارت"],
-    15:["Hub Tizi Ouzou 15 مكتب تيزي وزو"],
+    1:["Hub Adrar 01 مكتب أدرار"],2:["Hub Chlef 02 مكتب الشلف","Hub Ténès 02 مكتب تنس"],3:["Hub Laghouat 03 مكتب الأغواط"],
+    4:["Hub Ain El Beida 04 مكتب عين البيضاء","Hub Oum El Bouaghi 04 مكتب أم البواقي"],5:["Hub Batna 05 مكتب باتنة"],
+    6:["Hub Bejaia 06 مكتب بجاية","Hub Akbou 06 مكتب أقبو"],7:["Hub Biskra 07 مكتب بسكرة"],8:["Hub Béchar 08 مكتب بشار"],
+    9:["Hub Blida 09 مكتب البليدة","Hub Bougara 09 مكتب بوقرة","Hub Mouzaia 09 مكتب موزاية"],10:["Hub Bouira 10 مكتب البويرة"],
+    11:["Hub Tamanrasset 11 مكتب تامنراست"],12:["Hub Tebessa 12 مكتب تبسة"],13:["Hub Tlemcen 13 مكتب تلمسان"],
+    14:["Hub Tiaret 14 مكتب تيارت"],15:["Hub Tizi Ouzou 15 مكتب تيزي وزو"],
     16:["Hub El Jomhoria 16 مكتب الجمهورية","Hub Reghaia 16 مكتب رغاية","Hub Birtouta 16 مكتب بئرتوتة","Hub Ouled Fayet 16 مكتب أولاد فايت","Hub Birkhadem 16 مكتب بئرخادم","Hub Baraki 16 مكتب براقي","Hub Lidou 16 مكتب برج الكيفان"],
-    17:["Hub Djelfa 17 مكتب الجلفة"],
-    18:["Hub Jijel 18 مكتب جيجل","Hub Taher 18 مكتب الطاهير"],
-    19:["Hub Setif 19 مكتب سطيف","Hub El Eulma 19 مكتب العلمة"],
-    20:["Hub Saida 20 مكتب سعيدة"],
-    21:["Hub Skikda 21 مكتب سكيكدة"],
-    22:["Hub Sidi Belabes 22 مكتب سيدي بلعباس"],
-    23:["Hub Annaba 23 مكتب عنابة","Hub El Bouni 23 مكتب البوني"],
-    24:["Hub Guelma 24 مكتب قالمة"],
-    25:["Hub Belle vue 25 مكتب المنظر الجميل","Hub Constantine 25 مكتب قسنطينة","Hub Zouaghi 25 مكتب زواغي"],
-    26:["Hub Médéa 26 مكتب المدية"],
-    27:["Hub Mostaganem 27 مكتب مستغانم"],
-    28:["Hub M'sila 28 مكتب المسيلة","Hub Bou Saada 28 مكتب بوسعادة"],
-    29:["Hub Mascara 29 مكتب معسكر"],
-    30:["Hub Hassi Messaoud 30 مكتب حاسي مسعود","Hub Ouargla 30 مكتب ورقلة"],
-    31:["Hub Canastel 31 مكتب كاناستال","Hub El Morchid 31 مكتب المرشد","Hub Maraval 31 مكتب مارافال"],
-    32:["Hub El Bayadh 32 مكتب البيض"],
-    33:["Hub Illizi 33 مكتب إيليزي"],
-    34:["Hub Bordj Bou Arreridj 34 مكتب برج بوعريريج"],
-    35:["Hub Boumerdes 35 مكتب بومرداس","Hub Bordj Menaiel 35 مكتب برج منايل"],
-    36:["Hub El Tarf 36 مكتب الطارف"],
-    37:["Hub Tindouf 37 مكتب تندوف"],
-    38:["Hub Tissemsilt 38 مكتب تيسمسيلت"],
-    39:["Hub El Oued 39 مكتب الوادي"],
-    40:["Hub Khenchela 40 مكتب خنشلة"],
-    41:["Hub Souk Ahras 41 مكتب سوق أهراس"],
-    42:["Hub Tipaza 42 مكتب تيبازة","Hub Kolea 42 مكتب القليعة"],
-    43:["Hub Mila 43 مكتب ميلة"],
-    44:["Hub Ain Defla 44 مكتب عين الدفلى"],
-    45:["Hub Naama 45 مكتب النعامة"],
-    46:["Hub Ain Temouchent 46 مكتب عين تموشنت"],
-    47:["Hub Ghardaia 47 مكتب غرداية"],
-    48:["Hub Relizane 48 مكتب غليزان"],
-    49:["Hub Timimoune 49 مكتب تيميمون"],
-    50:["Hub Bordj Badji Mokhtar 50 مكتب برج باجي مختار"],
-    51:["Hub Ouled Djellal 51 مكتب أولاد جلال"],
-    52:["Hub Beni Abbes 52 مكتب بني عباس"],
-    53:["Hub In Salah 53 مكتب عين صالح"],
-    54:["Hub In Guezzam 54 مكتب عين قزام"],
-    55:["Hub Touggourt 55 مكتب تقرت"],
-    56:["Hub Djanet 56 مكتب جانت"],
-    57:["Hub El M'Ghair 57 مكتب المغير"],
-    58:["Hub El Meniaa 58 مكتب المنيعة"]
+    17:["Hub Djelfa 17 مكتب الجلفة"],18:["Hub Jijel 18 مكتب جيجل","Hub Taher 18 مكتب الطاهير"],
+    19:["Hub Setif 19 مكتب سطيف","Hub El Eulma 19 مكتب العلمة"],20:["Hub Saida 20 مكتب سعيدة"],21:["Hub Skikda 21 مكتب سكيكدة"],
+    22:["Hub Sidi Belabes 22 مكتب سيدي بلعباس"],23:["Hub Annaba 23 مكتب عنابة","Hub El Bouni 23 مكتب البوني"],
+    24:["Hub Guelma 24 مكتب قالمة"],25:["Hub Belle vue 25 مكتب المنظر الجميل","Hub Constantine 25 مكتب قسنطينة","Hub Zouaghi 25 مكتب زواغي"],
+    26:["Hub Médéa 26 مكتب المدية"],27:["Hub Mostaganem 27 مكتب مستغانم"],28:["Hub M'sila 28 مكتب المسيلة","Hub Bou Saada 28 مكتب بوسعادة"],
+    29:["Hub Mascara 29 مكتب معسكر"],30:["Hub Hassi Messaoud 30 مكتب حاسي مسعود","Hub Ouargla 30 مكتب ورقلة"],
+    31:["Hub Canastel 31 مكتب كاناستال","Hub El Morchid 31 مكتب المرشد","Hub Maraval 31 مكتب مارافال"],32:["Hub El Bayadh 32 مكتب البيض"],
+    33:["Hub Illizi 33 مكتب إيليزي"],34:["Hub Bordj Bou Arreridj 34 مكتب برج بوعريريج"],35:["Hub Boumerdes 35 مكتب بومرداس","Hub Bordj Menaiel 35 مكتب برج منايل"],
+    36:["Hub El Tarf 36 مكتب الطارف"],37:["Hub Tindouf 37 مكتب تندوف"],38:["Hub Tissemsilt 38 مكتب تيسمسيلت"],39:["Hub El Oued 39 مكتب الوادي"],
+    40:["Hub Khenchela 40 مكتب خنشلة"],41:["Hub Souk Ahras 41 مكتب سوق أهراس"],42:["Hub Tipaza 42 مكتب تيبازة","Hub Kolea 42 مكتب القليعة"],
+    43:["Hub Mila 43 مكتب ميلة"],44:["Hub Ain Defla 44 مكتب عين الدفلى"],45:["Hub Naama 45 مكتب النعامة"],46:["Hub Ain Temouchent 46 مكتب عين تموشنت"],
+    47:["Hub Ghardaia 47 مكتب غرداية"],48:["Hub Relizane 48 مكتب غليزان"],49:["Hub Timimoune 49 مكتب تيميمون"],
+    50:["Hub Bordj Badji Mokhtar 50 مكتب برج باجي مختار"],51:["Hub Ouled Djellal 51 مكتب أولاد جلال"],52:["Hub Beni Abbes 52 مكتب بني عباس"],
+    53:["Hub In Salah 53 مكتب عين صالح"],54:["Hub In Guezzam 54 مكتب عين قزام"],55:["Hub Touggourt 55 مكتب تقرت"],
+    56:["Hub Djanet 56 مكتب جانت"],57:["Hub El M'Ghair 57 مكتب المغير"],58:["Hub El Meniaa 58 مكتب المنيعة"]
   };
 
   function $(id) { return document.getElementById(id); }
 
-  // ===== Slider =====
   function buildSlider() {
     var thumbs = $('thumbnails');
     if (!thumbs) return;
@@ -667,7 +711,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     });
   }
 
-  // ===== Variants =====
   function selectVariant(btn) {
     document.querySelectorAll('.variant-btn').forEach(function (b) { b.classList.remove('active'); });
     btn.classList.add('active');
@@ -679,7 +722,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     };
   }
 
-  // ===== Wilaya =====
   function populateWilayas() {
     var sel = $('wilaya');
     if (!sel) return;
@@ -713,19 +755,25 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     var wilaya = parseInt($('wilaya').value, 10);
     var method = (document.querySelector('input[name="deliveryMethod"]:checked') || {}).value || 'office';
     var officeSelect = $('office');
+    var communeSelect = $('commune');
     var unavailableMsg = $('delivery-unavailable-msg');
     var submitBtn = $('submit-button');
 
     officeSelect.innerHTML = '';
+    communeSelect.innerHTML = '<option value="">اختر البلدية</option>';
 
     if (!wilaya) {
       unavailableMsg.classList.add('hidden');
       submitBtn.classList.remove('hidden');
+      $('office-group').classList.add('hidden');
+      $('commune-group').classList.add('hidden');
+      $('address-group').classList.add('hidden');
       return;
     }
 
     if (!isDeliveryAvailable(wilaya, method)) {
       $('office-group').classList.add('hidden');
+      $('commune-group').classList.add('hidden');
       $('address-group').classList.add('hidden');
       unavailableMsg.classList.remove('hidden');
       submitBtn.classList.add('hidden');
@@ -749,10 +797,24 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
         });
       }
       $('office-group').classList.remove('hidden');
+      $('commune-group').classList.add('hidden');
       $('address-group').classList.add('hidden');
     } else {
       $('office-group').classList.add('hidden');
+      $('commune-group').classList.remove('hidden');
       $('address-group').classList.remove('hidden');
+
+      var communes = communesByWilaya[wilaya] || [];
+      if (communes.length === 0) {
+        communeSelect.innerHTML = '<option value="">يرجى إضافة بلديات هذه الولاية في الكود</option>';
+      } else {
+        communes.forEach(function (c) {
+          var opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = c;
+          communeSelect.appendChild(opt);
+        });
+      }
     }
   }
 
@@ -760,7 +822,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     handleWilayaChange();
   }
 
-  // ===== Phone validation =====
   function validatePhone() {
     var val = $('phone').value.trim();
     var valid = PHONE_REGEX.test(val);
@@ -775,7 +836,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     return valid;
   }
 
-  // ===== Message =====
   function showMessage(text, type) {
     var box = $('messageBox');
     box.textContent = text;
@@ -791,7 +851,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     box.className = 'message-box';
   }
 
-  // ===== Submit =====
   async function submitOrder(e) {
     e.preventDefault();
     if (isSubmitting) return;
@@ -808,9 +867,9 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     var wilayaIndex = $('wilaya').value;
     var wilayaFr = wilayaNamesFr[parseInt(wilayaIndex, 10)] || '';
     var officeName = method === 'office' ? $('office').value : '';
+    var communeName = method === 'home' ? $('commune').value : '';
     var address = method === 'home' ? $('address').value.trim() : '';
 
-    // حساب الإجمالي مباشرة
     var deliveryCost = getDeliveryCost(wilayaIndex, method);
     var total = (selectedVariant ? selectedVariant.price : 0) + deliveryCost;
 
@@ -821,12 +880,12 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     if (!wilayaIndex) { showMessage('يرجى اختيار الولاية.', 'error'); return; }
     if (!isDeliveryAvailable(wilayaIndex, method)) { showMessage('التوصيل غير متاح لهذه الولاية.', 'warning'); return; }
     if (method === 'office' && !officeName) { showMessage('يرجى اختيار المكتب.', 'error'); return; }
-    if (method === 'home' && !address) { showMessage('يرجى كتابة العنوان الكامل.', 'error'); return; }
+    // التحقق من البلدية فقط (العنوان أصبح اختيارياً)
+    if (method === 'home' && !communeName) { showMessage('يرجى اختيار البلدية.', 'error'); return; }
 
     var cleanPhone = phone.replace(/\D/g, '');
     var dedupKey = 'ord_' + Date.now() + '_' + cleanPhone + '_' + Math.random().toString(36).slice(2, 7);
 
-    // InitiateCheckout
     trackEvent('InitiateCheckout', {
       content_ids: [selectedVariant.id],
       content_name: PRODUCT_NAME,
@@ -845,9 +904,9 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
       "Nom Complet": fullName,
       "Téléphone 1": formatPhone(phone),
       "Téléphone 2": altPhone ? formatPhone(altPhone) : '',
-      "Code Wilaya": wilayaIndex, // ✅ تم إضافة رمز الولاية هنا
+      "Code Wilaya": wilayaIndex,
       "Wilaya": wilayaFr,
-      "Commune": '',
+      "Commune": communeName,
       "Adresse": method === 'home' ? address : '',
       "Produit": PRODUCT_NAME + ' - ' + selectedVariant.label,
       "Quantité": selectedVariant.qty,
@@ -896,7 +955,6 @@ input[type="radio"] { accent-color: #000; width: 18px; height: 18px; }
     }
   }
 
-  // ===== Init =====
   function initPage() {
     populateWilayas();
     buildSlider();
